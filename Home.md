@@ -1,1 +1,1 @@
-Welcome to the TrainStationFunProject wiki!
+Create a simulation based around a functioning train system. Collect statistics based upon the simulation.
